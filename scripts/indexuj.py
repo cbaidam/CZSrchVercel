@@ -24,8 +24,9 @@ SEED_URLS = [
     "https://www.seznam.cz",
     "https://www.novinky.cz",
     "https://www.seznamzpravy.cz",
-    "https://www.cs.wikipedia.org",
-    "https://www.en.wikipedia.org",
+    "https://www.firefox.com/en-US"
+    "https://www.firefox.com/cs",
+    "https://www.mozzila.org",
     "https://www.idnes.cz",
     "https://www.aktualne.cz",
     "https://www.irozhlas.cz",
