@@ -4,6 +4,7 @@ Jednoduchy crawler. Jednou denne ho spusti GitHub Actions (viz
 stahne je, vytahne titulek + kratky text a ulozi do api/pages.jsonl.
 Ten pak cte vyhledavac v api/main.py.
 """
+print("START")
 import json
 import re
 import time
