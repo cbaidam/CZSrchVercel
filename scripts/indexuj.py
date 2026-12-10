@@ -17,10 +17,6 @@ from bs4 import BeautifulSoup
 
 # Odkud se zacina crawlovat - klidne si doplň vlastni stranky.
 SEED_URLS = [
-    "https://www.google.com/",
-    "https://www.youtube.com/",
-    "https://www.microsoft.com",
-    "https://www.nintendo.com",
     "https://www.vercel.com",
     "https://www.seznam.cz",
     "https://www.novinky.cz",
